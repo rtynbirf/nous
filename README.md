@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/nous"><img src="banner.png" width="100%" alt="nous — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/nous@main/repo-muse.svg" width="100%" alt="Муза nous: мастерская МАЛЕВИЧ · БЕЛОЕ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 261 | 48 | 170 | 2026-11-28 | 1 |
+| 266 | 51 | 184 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# nous
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/nous"><img src="banner.png" width="100%" alt="nous — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # nous
 
