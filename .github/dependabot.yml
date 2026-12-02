@@ -1,0 +1,13 @@
+# НОУС · dependabot: pip-экосистема, еженедельно.
+# actions-зависимости НЕ здесь: единственный lockfile пинов — manifests/pins.yaml
+# (ADR-0010), второй реестр пинов запрещён (урок М-13: рой переоткрывал канал).
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      python-deps:
+        patterns:
+          - "*"

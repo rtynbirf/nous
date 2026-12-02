@@ -48,6 +48,10 @@ nav:
       - Мост в cell-swarm: genesis/cell-swarm-binding.md
       - Дайджест мировых трендов (волна-2): genesis/world-trends-digest.md
       - ρ-Governor (v0.1): genesis/semantic-governor.md
+      - Закон додела (TH-HZ-02): genesis/law-completion.md
+      - Ревизия организма TH-HZ-02: genesis/organism-revision-th-hz-02.md
+      - Дайджест мировых трендов (волна-4): genesis/world-trends-digest-volna-4.md
+      - РЕЕСТР анти-галлюцинации (дубль два): genesis/dubl-dva-reestr-2026-11-20.md
   - РАЗБОР 9:
       - Витрина досье: razbor/index.md
       - Аудит монолога исполнителя: razbor/audit-razbor-9-monolog.md
@@ -94,6 +98,9 @@ nav:
       - 0015 Релизный SBOM и точный набор: decisions/0015-release-sbom-exact-set.md
       - 0016 Мембрана выпуска: decisions/0016-release-membrane.md
       - 0017 Тренд-радар: decisions/0017-trend-radar.md
+      - 0018 Советы навигатора (черновик): decisions/0018-navigator-advice.md
+      - 0019 Tombstone гипотезы (черновик): decisions/0019-tombstone-hypothesis.md
+      - 0020 Протокол-Мост (черновик): decisions/0020-protocol-bridge.md
   - Референс:
       - Структура: reference/structure.md
       - Верификация LLM=ИИ: reference/llm-device-verification.md

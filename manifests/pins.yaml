@@ -40,6 +40,12 @@ actions: # полное имя action → тег + commit-SHA (проверен�
     sha: "83d9cd684c87d95d656c1458ef04895a7f1cbd8e"
     verified_at: "2026-10-29"
     method: "git ls-remote с дереференсом тега"
+  rtynbirf/khozyain/.github/workflows/witness.yml:
+    tag: main@5ea8c82
+    sha: "5ea8c82ac715d6cbe8049e7b410296ab12321b0e"
+    verified_at: "2026-12-02"
+    method: "GET /repos/rtynbirf/khozyain/commits?path=.github/workflows/witness.yml (HEAD файла, волна 12)"
+
 tools:
   python:
     ref: "3.12"

@@ -4,12 +4,16 @@ on:
     - cron: "56 5 * * 1"
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
   witness:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 — канон М-28/ADR-0010 # был v4 — канон М-28
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - name: СВИДЕТЕЛЬСТВО (живой счёт, ни одной цифры из README без сверки)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -61,6 +61,12 @@ class TestWorkflows(unittest.TestCase):
     def test_checkout_disables_persist_credentials(self):
         for path in self.files:
             data = yaml.safe_load(path.read_text(encoding="utf-8"))
+            # Калибровка карты (волна 12): job с uses (composite-caller) по закону
+            # GitHub Actions шагов не имеет — checkout живёт в самом композите
+            # (rtynbirf/khozyain/.github/workflows/witness.yml, запинован в pins.yaml).
+            callers_only = all(j.get("uses") for j in data.get("jobs", {}).values())
+            if callers_only and data.get("jobs"):
+                continue
             found = False
             for job in data.get("jobs", {}).values():
                 for step in job.get("steps", []):

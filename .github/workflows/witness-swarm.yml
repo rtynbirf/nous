@@ -8,4 +8,5 @@ permissions:
 jobs:
   witness:
     # SSOT: rtynbirf/khozyain · автомат свидетеля · НОСИТЕЛЬ СМЕРТЕН = КОММИТ НЕТ
-    uses: rtynbirf/khozyain/.github/workflows/witness.yml@main
+    # пин композита по SHA (ADR-0004/ADR-0010): волна 12 сняла @main и битый «branches: ain]»
+    uses: rtynbirf/khozyain/.github/workflows/witness.yml@5ea8c82ac715d6cbe8049e7b410296ab12321b0e # v5ea8c82
