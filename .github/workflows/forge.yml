@@ -27,7 +27,7 @@ on:
         default: false
   schedule:
     # 02:37 UTC — ночная сборка: нечётное время против пиков (шаблонные кроны бьют в :00)
-    - cron: '37 2 * * *'
+    - cron: "41 5 * * *"
 
 permissions:
   contents: read
