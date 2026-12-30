@@ -6,6 +6,7 @@ repos:
       - id: trailing-whitespace
         exclude: \.md$
       - id: end-of-file-fixer
+        exclude: ^hologram\.json$
       - id: check-yaml
       - id: check-toml
       - id: check-merge-conflict
