@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "nous",
@@ -394,8 +394,20 @@
  ],
  "flesh": [
   {
+   "name": ".github",
+   "desc": "инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
    "name": "factum",
    "desc": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч.",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "khozyain-mirror",
+   "desc": "Зеркало khozyain (SSOT свидетеля роя) — снятие A-001: Dead Vendor Test. Процедура переперенаправления — в sync/RE_POINT_PROCEDURE.md.",
    "lang": "Python",
    "cluster": ""
   }
